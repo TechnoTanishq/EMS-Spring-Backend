@@ -17,6 +17,7 @@ public class EmployeeController {
     private EmployeeService employeeService;
 
     @PostMapping
+            //to create a new employee entry
     public ResponseEntity<EmployeeDto> createEmployee(@RequestBody EmployeeDto employeeDto) {
         EmployeeDto savedEmployee = employeeService.createEmployee(employeeDto);
         return new ResponseEntity<>(savedEmployee, HttpStatus.CREATED);
